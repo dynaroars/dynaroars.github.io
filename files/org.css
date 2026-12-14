@@ -28,13 +28,31 @@ blockquote {
   padding: 0.5em 10px;
 }
 
+pre {
+  overflow-x: auto;
+  padding: 0.75em 1em;
+}
+
+pre code {
+  border: 0;
+  box-shadow: none;
+  padding: 0;
+  background: none;
+}
+
 .styled {
   list-style: none;
   padding: 0;
 }
 
-.styled li::before {
+.styled li[data-icon]::before {
   content: attr(data-icon);
+  content: attr(data-icon) / "";
+  margin-right: 0.4em;
+}
+
+.header-links a:not(:first-child) {
+  margin-left: 0.35em;
 }
 
 details > summary {
@@ -47,12 +65,6 @@ details > summary {
   right: 0.5em;
   top: 0.5em;
   padding: 0.5em 5px;
-}
-
-#toc #full { display: none; }
-#toc:hover #full,
-#toc details[open] #full {
-  display: block;
 }
 
 .myborder {
@@ -81,7 +93,7 @@ details > summary {
   }
 
   /* collapse the Contents button to just its icon (label returns when opened) */
-  #toc details:not([open]) summary strong {
+  #toc details:not([open]) summary .toc-label {
     display: none;
   }
 
