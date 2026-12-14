@@ -3,14 +3,14 @@
 
   <head>
     <meta charset="utf-8">
-    <title>This is the best f**king academic website.</title>
+    <title>This is the best academic website.</title>
     <meta name="author" content="ROARS@GMU — ThanhVu Nguyen">
-    <meta name="description" content="How an academic lab website should actually be built: hand-written HTML, one tiny stylesheet, zero fonts, zero frameworks, zero generators, zero bullshit.">
+    <meta name="description" content="How an academic lab website should actually be built: hand-written HTML, one small stylesheet, zero web fonts, zero frameworks, and zero generators.">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://roars.dev/thebestacademicwebsite.html">
-    <meta property="og:title" content="This is the best f**king academic website.">
-    <meta property="og:description" content="37 KB of hand-written HTML, one stylesheet, a 1.2 KB dinosaur, zero frameworks, zero trackers, and zero excuses.">
+    <meta property="og:title" content="This is the best academic website.">
+    <meta property="og:description" content="37 KB of hand-written HTML, one stylesheet, a 1.2 KB dinosaur, zero frameworks, and zero trackers.">
     <meta property="og:image" content="https://roars.dev/files/dino.png">
     <link rel="canonical" href="https://roars.dev/thebestacademicwebsite.html">
     <link rel="stylesheet" href="files/org.css">
@@ -26,128 +26,123 @@
           <li><a href="#handwritten">Hand-Written</a></li>
           <li><a href="#phones">Your Phone</a></li>
           <li><a href="#lightweight">Lightweight</a></li>
-          <li><a href="#nobs">No Bullshit</a></li>
-          <li><a href="#deliberate">Deliberate</a></li>
+          <li><a href="#whats-missing">What's Not Here</a></li>
+          <li><a href="#deliberate">Every Section</a></li>
           <li><a href="#steal">Steal It</a></li>
-          <li><a href="#satire">Satire</a></li>
+          <li><a href="#satire">Tongue-in-Cheek</a></li>
           <li><a href="#faq">FAQ</a></li>
         </ul>
       </details>
     </nav>
 
     <header>
-      <h1>This is the best f**king academic website.</h1>
-      <p>And it's freaking perfect. Seriously, what the hell else does a professor, PhD student, postdoc, or research lab actually need? This is <strong>ROARS</strong> 🦖 at GMU, and this is how an academic website like <a href="index.html">roars.dev</a> ought to be built.</p>
+      <h1>This is the best academic website.</h1>
+      <p>Seriously, what else does a professor, PhD student, postdoc, or research lab actually need? This is <strong>ROARS</strong> 🦖 at GMU, and this is how we think an academic website like <a href="index.html">roars.dev</a> should be built.</p>
     </header>
 
     <main>
-      <p>You spend four weekends fighting a static-site generator, wrangling 1,400 npm packages, and writing 1,000 lines of CSS because you think some reviewer gets a thrill watching your headshot fade in with a <code>box-shadow</code>.</p>
+      <p>People spend weekends fighting a static-site generator, wrangling hundreds of npm packages, and tweaking CSS animations so their headshot fades in nicely with a <code>box-shadow</code>. In reality, nobody visiting an academic website cares about that.</p>
 
-      <p><strong>Dead wrong.</strong> Here's what a damn good academic website actually is:</p>
+      <p>Here's what actually makes a good academic website:</p>
       <div class="myborder">
         <ul>
-          <li>Lightweight, and it loads instantly — even on two-bar conference hotel Wi-Fi during a keynote.</li>
-          <li>Has every single thing a prospective student, reviewer, collaborator, or NSF program manager wants to know in under ten seconds.</li>
-          <li>Accessible to everyone (or at least not actively hostile to people who aren't running the latest Chrome on a brand-new MacBook).</li>
-          <li>Legible, and gets the damn point across — assuming you have one — instead of 50 MB of photos of you eating exotic food or staring thoughtfully at a whiteboard.</li>
+          <li>Lightweight, and loads instantly — even on spotty conference hotel Wi-Fi.</li>
+          <li>Gives a prospective student, reviewer, collaborator, or NSF program manager what they came for in a few seconds.</li>
+          <li>Readable and accessible to everyone, not just people running the latest Chrome on a brand-new laptop.</li>
+          <li>Gets to the point — papers, code, students, and contact info — instead of 50 MB of stock photos or heavy media.</li>
         </ul>
       </div>
 
       <section id="camps">
-        <h2>Well, guess what</h2>
-        <p>There are three ways to ruin an academic website, and academia has mastered all of them:</p>
+        <h2>Three camps</h2>
+        <p>Most academic websites tend to fall into one of three camps:</p>
         <div class="myborder">
           <ul>
-            <li><strong>Camp one doesn't have the chops to build a website themselves.</strong> One command, some overused template — <code>hugo new site</code>, <code>al-folio</code>, <code>academicpages</code> — done.
+            <li><strong>Camp one: copy-paste a template and forget it.</strong> Run one command, grab a standard theme — <code>hugo new site</code>, <code>al-folio</code>, <code>academicpages</code> — fill in a few fields, and call it done.
               <ul>
-                <li>Zero love, zero thought.</li>
-                <li>Looks like ten thousand identical sites, because it literally is the same crap: the same circular headshot, the same Font Awesome icon row, the same "Recent Posts" nobody has posted to since 2022.</li>
-                <li>Two years later Ruby upgrades, Node rots, <code>bundle install</code> barfs 600 lines of red text, and your "News" section still congratulates a PhD student who now has tenure.</li>
-                <li>No effort isn't minimalism. It's laziness in a nicer font.</li>
+                <li>It looks identical to ten thousand other sites: the same circular headshot, the same Font Awesome icon row, the same "Recent Posts" nobody has updated since 2022.</li>
+                <li>Two years later Ruby or Node upgrades, <code>bundle install</code> dumps 600 lines of errors, and the "News" section is still congratulating a PhD student who now has tenure.</li>
               </ul>
             </li>
-            <li><strong>Camp two vibe-codes.</strong> The new kids on the block — they don't know HTML, CSS, or JavaScript, so they paste a prompt into Claude or ChatGPT and ship whatever hallucinatory fever dream falls out.
+            <li><strong>Camp two: one-prompt vibe-coding.</strong> Don't get me wrong — I use AI tools extensively for coding (we built apps like <a href="https://cspicks.roars.dev">CSPicks</a> that way, after hundreds of iterations). The problem is pasting one prompt into Claude or ChatGPT and shipping whatever falls out without understanding or owning it:
               <ul>
-                <li>13 MB of React dependencies they've never heard of and a WebGL particle background that spins your laptop fan into orbit just to show three PDF links.</li>
-                <li>A build step they can't explain, plus 47 Dependabot security alerts their GitHub Actions pipeline will never fix.</li>
-                <li>When it breaks, they paste the stack trace back into the chat and pray they don't burn through their token limit fixing a typo in their own bio.</li>
+                <li>13 MB of React dependencies and a WebGL particle background that spins up your laptop fan just to show three PDF links.</li>
+                <li>A build step you can't explain, plus 47 Dependabot alerts that will never get fixed.</li>
+                <li>When you want to fix a typo in your bio, you're back in a chat window hoping it doesn't break the layout.</li>
               </ul>
             </li>
-            <li><strong>Camp three gave up.</strong> Sick of camps one and two, they nuked their site and left a single bare link to Google Scholar.
+            <li><strong>Camp three: giving up entirely.</strong> Tired of camps one and two, they delete their site and leave a single link to Google Scholar.
               <ul>
-                <li>No news, no students, no code, no context, no lab — just a citation counter going up inside someone else's walled garden.</li>
-                <li>That's not minimalism. That's the minimalism of having nothing to say.</li>
+                <li>No news, no students, no code, no lab context — just a citation counter inside someone else's platform.</li>
               </ul>
             </li>
           </ul>
         </div>
-        <p><a href="index.html">Roars</a> is none of them. Somebody read every line, because somebody wrote every f**king line. Here's why.</p>
+        <p><a href="index.html">Roars</a> tries to avoid all three. It's simple enough that a human wrote and understands every line. Here's why.</p>
       </section>
 
       <section id="handwritten">
-        <h2>Hand-written HTML, not barfed out by a machine</h2>
+        <h2>Hand-written HTML, no build step</h2>
         <div class="myborder">
           <ul>
-            <li>A static site generator takes config files, templates, plugins, and a <code>node_modules</code> black hole to produce… static HTML.</li>
-            <li>So skip the <code>config.toml</code>, the Ruby version manager, the CI pipeline, and the broken dark-mode toggle that sh*ts the bed on reload — and just write the static HTML.</li>
-            <li>No generator, no theme, no build step. Just a human, a text editor, and <code>git push</code>, the way the web was meant to be… in the 1990s.</li>
-            <li>Adding a new paper takes ten seconds, not two hours debugging why Yarn hates OpenSSL 3.</li>
+            <li>A static site generator takes config files, templates, plugins, and a <code>node_modules</code> folder to produce… static HTML.</li>
+            <li>You can skip the <code>config.toml</code>, the Ruby version manager, the CI pipeline, and the dark-mode toggle that breaks on reload — and just write the static HTML directly.</li>
+            <li>No generator, no theme, no build step. Just a text editor (Emacs, if you want to keep it old-school) and <code>git push</code>.</li>
+            <li>Adding a new paper takes ten seconds, not two hours debugging why a package manager stopped working.</li>
           </ul>
         </div>
       </section>
 
       <section id="phones">
-        <h2>Probably not optimized for your phone. Good.</h2>
+        <h2>Not tuned for your phone (and that's fine)</h2>
         <div class="myborder">
           <ul>
-            <li>Sure, it reflows, wraps cleanly, and won't fall over on a small screen.</li>
-            <li>But I sure as hell didn't lose sleep pixel-tuning an app-like drawer for your candy-bar display. This is dense, desktop-grade HTML packed with actual research.</li>
-            <li>Looks a little snug while you squint at it in the coffee line? Wild idea: read it on a <strong>real computer</strong>, like a grown-ass adult reading research.</li>
-            <li>Papers weren't meant to be thumbed through between TikToks.</li>
+            <li>It reflows, wraps cleanly, and is perfectly readable on a small screen.</li>
+            <li>That said, we didn't lose sleep tuning an app-like drawer menu for a phone screen. This is dense, desktop-first HTML meant for reading about research.</li>
+            <li>If it feels a little snug while you're checking it in line for coffee, open it on a laptop. Most people aren't reading papers or digging into a lab's codebase on their phone anyway.</li>
           </ul>
         </div>
       </section>
 
       <section id="lightweight">
-        <h2>It's genuinely lightweight — and it just works</h2>
+        <h2>Genuinely lightweight — and it just works</h2>
         <div class="myborder">
           <ul>
             <li><strong>37 KB total</strong> on <a href="index.html">roars.dev</a>: <code>index.html</code> is 33,163 bytes, <code>org.css</code> is 2,994 bytes, and the dinosaur mascot is 1,272 bytes.</li>
             <li><strong>Zero web fonts.</strong> <code>org.css</code> doesn't even set a <code>font-family</code>, so you're reading this in your own system font at 0 ms latency.</li>
-            <li>You loaded 200 KB of framework to animate a damn <code>&lt;div&gt;</code>. We loaded a text file.</li>
-            <li>Real semantic HTML5 tags (<code>nav</code>, <code>header</code>, <code>main</code>, <code>section</code>, <code>time</code>, <code>address</code>, <code>details</code>), so browsers, search engines, and screen readers actually know what the hell is on the page.</li>
-            <li>Turn JavaScript off and it renders identically. Load it in a 15-year-old browser. I dare you.</li>
+            <li>Semantic HTML5 tags (<code>nav</code>, <code>header</code>, <code>main</code>, <code>section</code>, <code>time</code>, <code>address</code>, <code>details</code>), so browsers, search engines, and screen readers know what's on the page.</li>
+            <li>Turn JavaScript off and it renders identically. It'll even load fine in a 15-year-old browser.</li>
           </ul>
         </div>
 
-        <p>Point for point — a real academic site versus a "Modern" one:</p>
+        <p>Point for point — a plain academic site versus a "modern" one:</p>
         <div class="myborder">
           <ul>
             <li><strong>Total weight</strong>: 37 KB, versus 4.8 MB and a loading spinner.</li>
             <li><strong>JavaScript</strong>: one line (and it roars), versus 1.2 MB you use 4% of.</li>
-            <li><strong>Web fonts</strong>: zero, versus seven weights, all blocking render.</li>
+            <li><strong>Web fonts</strong>: zero, versus seven weights blocking render.</li>
             <li><strong>Network requests</strong>: three, versus 142, half of them trackers.</li>
-            <li><strong>Build step</strong>: none, versus a CI pipeline, broken gems, and a Netlify bill.</li>
-            <li><strong>Cookie banners</strong>: none, versus one sitting directly on top of the content you came for.</li>
-            <li><strong>With JavaScript off</strong>: works 100%, versus a blank white rectangle.</li>
-            <li><strong>Dark mode</strong>: obeys your OS (light and Solarized dark), versus a toggle that forgets on reload.</li>
-            <li><strong>Still works in 2046</strong>: guaranteed, versus already broken before your next grant renewal.</li>
+            <li><strong>Build step</strong>: none, versus a CI pipeline, broken gems, and a hosting bill.</li>
+            <li><strong>Cookie banners</strong>: none, versus one sitting right on top of the content you came for.</li>
+            <li><strong>With JavaScript off</strong>: works 100%, versus a blank white page.</li>
+            <li><strong>Dark mode</strong>: follows your OS (light and Solarized dark), versus a toggle that forgets on reload.</li>
+            <li><strong>Still works in 2046</strong>: almost certainly, versus already broken before your next grant renewal.</li>
           </ul>
         </div>
       </section>
 
-      <section id="nobs">
-        <h2>And no, you won't find</h2>
+      <section id="whats-missing">
+        <h2>What you won't find here</h2>
         <div class="myborder">
           <ul>
-            <li>Ads. None. Your adblocker is having its most relaxed day of the year, because there's not a damn thing here to block.</li>
-            <li>A "🍪 We value your privacy" wall brokering your eyeballs to 1,400 ad partners.</li>
-            <li>A newsletter popup 200 ms after you arrive. We don't want your damn email.</li>
-            <li>A chatbot named Sparky offering to help you "navigate" a bulleted list of papers.</li>
+            <li>Ads. Nothing for your adblocker to block.</li>
+            <li>A "🍪 We value your privacy" wall sharing your visit with 1,400 ad partners.</li>
+            <li>A newsletter popup 200 ms after you arrive. We don't want your email.</li>
+            <li>A chatbot offering to help you "navigate" a bulleted list of papers.</li>
             <li>An autoplay hero video of grad students pointing at a whiteboard in slow motion.</li>
-            <li>"Sign in with Google to continue reading." It's published. That's the whole f**king point.</li>
-            <li>A row of social icons begging you to Follow us on X, Connect on LinkedIn, or Like us on Facebook. We're not "thrilled to announce," not "humbled and honored," and not about to live-tweet a proof grinding through an SMT solver one reply at a time.</li>
-            <li>An algorithm. The <a href="index.html#news">News</a> section is just things that actually happened, newest first. Want updates? Bookmark the page. Your attention stays yours.</li>
+            <li>"Sign in with Google to continue reading." It's public research — that's the whole point.</li>
+            <li>A row of social icons asking you to Follow us on X, Connect on LinkedIn, or Like us on Facebook. We're not big on "thrilled to announce" or "humbled and honored" posts.</li>
+            <li>An algorithm. The <a href="index.html#news">News</a> section is just things that actually happened, newest first.</li>
           </ul>
         </div>
       </section>
@@ -157,43 +152,43 @@
         <figure>
           <img src="files/dino.png" alt="DinoROARS, the lab mascot" width="120" height="120" loading="lazy">
         </figure>
-        <p>DinoROARS — 1,272 bytes of pure happiness. He's our cat, except he's a dinosaur. Be happy.</p>
+        <p>DinoROARS — 1,272 bytes. Our lab mascot (like a cat, except he's a dinosaur).</p>
       </section>
 
       <section id="deliberate">
-        <h2>Every inch is deliberate. Unlike your university's.</h2>
-        <p>Go load your department's homepage — <code>cs.gmu.edu</code> or whatever bloated <code>.edu</code> you're stuck with:</p>
+        <h2>Every section has a purpose (unlike most university sites)</h2>
+        <p>Go load a typical university department homepage — <code>cs.gmu.edu</code> or most any <code>.edu</code> site:</p>
         <div class="myborder">
           <ul>
-            <li>A hero carousel of students crunching through autumn leaves.</li>
-            <li>A mega-menu with eight dropdowns and zero links you actually need.</li>
-            <li>"Apply Now" chasing your cursor; "Give Now" chasing your wallet.</li>
-            <li>A cookie banner, an accessibility overlay widget that makes accessibility worse, an emergency-alert bar, and three ranking badges — all before a single word about actual research.</li>
-            <li>The professor's page: four clicks deep, last updated 2013, headshot a broken image icon after the last Drupal migration ate it.</li>
-            <li>Redesigned by a marketing agency every two years for half a million dollars, and somehow the content gets worse every single time.</li>
+            <li>A hero carousel of students walking through autumn leaves.</li>
+            <li>A mega-menu with eight dropdowns and none of the links you actually need.</li>
+            <li>"Apply Now" and "Give Now" buttons everywhere.</li>
+            <li>A cookie banner, an accessibility overlay widget that makes accessibility worse, an alert bar, and three ranking badges — all before a single word about actual research.</li>
+            <li>The faculty page: four clicks deep, last updated years ago, headshot broken after the last CMS migration.</li>
+            <li>Redesigned by an outside agency every couple of years, and somehow harder to use each time.</li>
           </ul>
         </div>
 
-        <p>Now look at an academic site where every section earns its damn place:</p>
+        <p>By contrast, here's an academic site where every section earns its place:</p>
         <div class="myborder">
           <ul>
-            <li><strong>Table of contents</strong>: a tiny fixed <code>&lt;details&gt;</code> list in the corner, not a mega-menu hiding "Quick Links" inside "Resources."</li>
-            <li><strong>News</strong>: an honest reverse-chronological feed. No auto-rotating carousel that flips before you finish the sentence. A native <code>&lt;details&gt;</code> "More" dropdown handles the archive without a plugin.</li>
-            <li><strong>Awards &amp; Press</strong>: real receipts, not a "#1 in something suspiciously regional" badge from a magazine nobody reads.</li>
-            <li><strong>People</strong>: real humans — current students and alumni, with links to their own pages — loading instantly instead of spinning behind a faculty-directory database query with half the photos missing.</li>
-            <li><strong>Joining us</strong>: the bozo filter. We won't answer LLM-generated "Dear Respected Professor, I am deeply passionate about your esteemed work" emails; the way in is a pull request. Your university just has an "Apply Now" button and a $75 fee.</li>
-            <li><strong>Research</strong>: what you actually work on, in plain sentences — not a buzzword cloud and a stock photo of gloved hands holding a glowing test tube.</li>
+            <li><strong>Table of contents</strong>: a small fixed <code>&lt;details&gt;</code> list in the corner, not a mega-menu hiding "Quick Links" inside "Resources."</li>
+            <li><strong>News</strong>: a plain reverse-chronological list. No auto-rotating carousel that flips before you finish reading. A native <code>&lt;details&gt;</code> "More" dropdown handles the archive without a plugin.</li>
+            <li><strong>Awards &amp; Press</strong>: concrete results, not vague ranking badges.</li>
+            <li><strong>People</strong>: current students and alumni with links to their own pages — loading instantly instead of waiting on a faculty-directory database query.</li>
+            <li><strong>Joining us</strong>: clear expectations up front. We link to our advising guide, we ignore generic LLM-generated "Dear Respected Professor" emails, and we tell you directly how to stand out (e.g., open a pull request or show something you built).</li>
+            <li><strong>Research</strong>: what we actually work on, in plain sentences — not a buzzword cloud and a stock photo of a glowing circuit board.</li>
             <li><strong>Publications</strong>: direct links to Google Scholar, a BibTeX list, and actual PDFs that don't 404 after a CMS migration.</li>
-            <li><strong>Software</strong>: proof you ship real artifacts people can run. A lab that can't ship a 37 KB website has no business bragging about systems engineering.</li>
-            <li><strong>Contact</strong>: a real building, a real room number, and a real email address — not a "Contact Us" web form that dumps into a shared inbox nobody checks.</li>
+            <li><strong>Software</strong>: proof that we build tools people can actually run, not just write papers.</li>
+            <li><strong>Contact</strong>: a real building, a real room number, and a real email address — not a "Contact Us" web form that goes into a shared inbox nobody checks.</li>
           </ul>
         </div>
-        <p>Every byte had to justify itself. Ask your university web team when they last <em>removed</em> a single damn thing.</p>
+        <p>Every part of the page has a reason to be there.</p>
       </section>
 
       <section id="steal">
         <h2>Steal this website</h2>
-        <p>Don't install a CLI. Don't clone a 400-file theme repo. View Source on <a href="index.html">index.html</a> + <a href="files/org.css">org.css</a>, or drop this bare-bones starter into an <code>index.html</code> and push it to GitHub Pages or <code>~/public_html</code>:</p>
+        <p>No need to install a CLI or clone a 400-file theme repo. View Source on <a href="index.html">index.html</a> + <a href="files/org.css">org.css</a>, or drop this bare-bones starter into an <code>index.html</code> and push it to GitHub Pages or <code>~/public_html</code>:</p>
 
         <details>
           <summary>Show starter academic homepage skeleton (zero dependencies)</summary>
@@ -235,7 +230,7 @@
       &lt;details&gt;
         &lt;summary&gt;Joining us&lt;/summary&gt;
         &lt;div class="myborder"&gt;
-          &lt;p&gt;Read a paper or open a PR on our GitHub before emailing. Generic LLM emails go straight to /dev/null.&lt;/p&gt;
+          &lt;p&gt;Read a paper or open a PR on our GitHub before emailing. Generic LLM emails won't get a reply.&lt;/p&gt;
         &lt;/div&gt;
       &lt;/details&gt;
     &lt;/section&gt;
@@ -245,34 +240,34 @@
           </div>
         </details>
 
-        <p>Notice how that collapsible box didn't need React, Alpine, or jQuery? HTML has had <code>&lt;details&gt;</code> for years.</p>
+        <p>Notice that the collapsible box above didn't need React, Alpine, or jQuery — HTML has had <code>&lt;details&gt;</code> for years.</p>
       </section>
 
       <section id="satire">
-        <h2>Yes, this is satire, you magnificent disaster</h2>
+        <h2>Yes, this is partly tongue-in-cheek</h2>
         <div class="myborder">
           <ul>
-            <li>Nobody's saying every academic website has to look this bare.</li>
-            <li>Every problem we have with websites is one we made ourselves. Websites start fast, functional, accessible, and durable until <em>you</em> break them.</li>
-            <li>We <strong>formally verify</strong> software and AI systems for a living: fewer moving parts, fewer things that can be wrong.</li>
-            <li>This site fits in your head — one code path, every branch reachable, and its single runtime side-effect, a <code>console.log</code> that roars, has never once failed in production.</li>
-            <li>Spend your weekend on the proof, the experiment, or touching grass — not debugging Ruby Gems.</li>
+            <li>Nobody is saying every academic website has to look this plain.</li>
+            <li>Most problems people have with maintaining websites are self-inflicted. Plain HTML starts fast, accessible, and durable until we pile layers on top of it.</li>
+            <li>In our lab, we work on <strong>formal verification</strong> for software and AI systems: fewer moving parts means fewer things that can go wrong.</li>
+            <li>This whole site fits in your head — one HTML file, one CSS file, and its single runtime side-effect (a <code>console.log</code> that roars) has never once failed in production.</li>
+            <li>Spend your weekend on research, writing, or family — not debugging Ruby Gems.</li>
           </ul>
         </div>
         <blockquote>
           <p>Good design is as little design as possible.</p>
-          <p>&mdash; some German designer (Dieter Rams)</p>
+          <p>&mdash; Dieter Rams</p>
         </blockquote>
       </section>
 
       <section id="faq">
-        <h2>Frequently unasked questions</h2>
+        <h2>FAQ</h2>
         <div class="myborder">
           <ul>
-            <li><strong>Where's the dark-mode toggle?</strong> Your OS already has one. We respect it via <code>prefers-color-scheme</code>. One less button to break.</li>
-            <li><strong>Why does it look so plain?</strong> Because it's legible, genius. You came for the papers, not the parallax.</li>
-            <li><strong>What's your carbon footprint?</strong> Roughly the CO₂ of the generic LLM email you were about to send — the one we won't answer.</li>
-            <li><strong>Did you A/B test the button color?</strong> There is no button. There is nothing to test. There is peace.</li>
+            <li><strong>Where's the dark-mode toggle?</strong> Your OS already has one. We respect it via <code>prefers-color-scheme</code>. One less button to maintain.</li>
+            <li><strong>Why does it look so plain?</strong> Because it's easy to read. People visit an academic site for papers, code, and students, not parallax scrolling.</li>
+            <li><strong>What's your carbon footprint?</strong> Roughly the same as one generic LLM email asking for an RA position.</li>
+            <li><strong>Did you A/B test the button color?</strong> There is no button, so there's nothing to test.</li>
           </ul>
         </div>
       </section>
@@ -281,8 +276,8 @@
         <h2>License</h2>
         <div class="myborder">
           <ul>
-            <li>Basically the <a href="https://en.wikipedia.org/wiki/WTFPL">WTFPL</a>: copy it, fork it, steal the HTML and <a href="files/org.css">org.css</a>, do whatever the hell you want.</li>
-            <li>One academic amendment: if you reuse the <em>research</em>, you <strong>cite it</strong>. We verify neural networks for a living; we notice missing references.</li>
+            <li>Copy it, fork it, steal the HTML and <a href="files/org.css">org.css</a> — do whatever you want with it. If you reuse our setup, we'll just take it as a compliment.</li>
+            <li>One exception: if you reuse the <em>research</em>, please <strong>cite it</strong>.</li>
           </ul>
         </div>
       </section>
@@ -290,9 +285,9 @@
 
     <footer>
       <div class="myborder">
-        <p>Inspired by <a href="https://motherfuckingwebsite.com">motherfuckingwebsite.com</a>, <a href="https://bettermotherfuckingwebsite.com">bettermotherfuckingwebsite.com</a>, and <a href="https://thebestmotherfucking.website">thebestmotherfucking.website</a>.</p>
-        <p><strong>Built by</strong> <a href="https://tvn.roars.dev">ThanhVu (Vu) Nguyen</a> and the humans at <a href="index.html">ROARS Lab @ GMU</a> (<a href="https://github.com/dynaroars">GitHub</a>, <a href="mailto:root@roars.dev">root@roars.dev</a>).</p>
-        <p>Want the real thing? Go to <a href="index.html">the actual ROARS site</a>. This is just the page bragging about how it's built. Plain HTML, no bullsh*t.</p>
+        <p>Inspired by <a href="https://motherfuckingwebsite.com">this</a>, <a href="https://bettermotherfuckingwebsite.com">that</a>, and <a href="https://thebestmotherfucking.website">that other one</a>.</p>
+        <p><strong>Built by</strong> <a href="https://tvn.roars.dev">ThanhVu (Vu) Nguyen</a> and the <a href="index.html">ROARS Lab @ GMU</a> (<a href="https://github.com/dynaroars">GitHub</a>, <a href="mailto:root@roars.dev">root@roars.dev</a>).</p>
+        <p>Want the actual lab page? Head over to <a href="index.html">roars.dev</a>. This is just the page explaining how it's built.</p>
       </div>
     </footer>
 
