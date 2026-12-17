@@ -1,5 +1,7 @@
 resources/letter/signature.png
 wiki/
+.ipynb_checkpoints/
+/ibook/**/Quiz 4 Sols.ipynb
 
 # Private source and shared password; publish only the encrypted HTML.
 /project-ideas.md

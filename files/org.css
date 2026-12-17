@@ -1,11 +1,25 @@
 body {
   margin: 20px auto;
   max-width: 80%;
-  line-height: 1.6;
   padding: 0 10px;
+  line-height: 1.6;
   background: snow;
   color: black;
+  --panel: ghostwhite;
+  --quote: darkgreen;
 }
+
+a { text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+blockquote {
+  margin: 1.5em 0;
+  padding: 0.5em 10px;
+  border-left: 3px dotted var(--quote);
+}
+
+blockquote, pre, code, #toc { background: var(--panel); }
+pre { overflow-x: auto; }
 
 .header-flex {
   display: flex;
@@ -13,32 +27,9 @@ body {
   align-items: center;
   gap: 2em;
 }
-.header-flex figure {
-  margin: 0;
-}
 
-ol li.year-gap {
-  margin-bottom: 1.5em;
-  padding-bottom: 0.5em;
-  border-bottom: 1px solid lightgray;
-}
-
-blockquote {
-  margin: 1.5em 0;
-  padding: 0.5em 10px;
-}
-
-pre {
-  overflow-x: auto;
-  padding: 0.75em 1em;
-}
-
-pre code {
-  border: 0;
-  box-shadow: none;
-  padding: 0;
-  background: none;
-}
+.header-flex figure { margin: 0; }
+.header-links a + a { margin-left: 0.35em; }
 
 .styled {
   list-style: none;
@@ -46,16 +37,11 @@ pre code {
 }
 
 .styled li[data-icon]::before {
-  content: attr(data-icon);
   content: attr(data-icon) / "";
   margin-right: 0.4em;
 }
 
-.header-links a:not(:first-child) {
-  margin-left: 0.35em;
-}
-
-details > summary {
+summary {
   font-weight: bold;
   cursor: pointer;
 }
@@ -65,149 +51,53 @@ details > summary {
   right: 0.5em;
   top: 0.5em;
   padding: 0.5em 5px;
+  max-height: 90vh;
+  overflow: auto;
 }
 
-.myborder {
-  padding: 0 10px;
-  border: 2px dotted transparent;
-}
+.myborder { padding: 2px 12px; }
+.myborder:hover { outline: 2px solid darkgreen; outline-offset: -2px; }
 
 @media (max-width: 600px) {
   body {
-    max-width: 100%;
+    max-width: none;
     margin-top: 10px;
+    overflow-wrap: anywhere;
   }
 
-  h1 {
-    font-size: 1.4em;
-  }
-
-  /* leave room only for the collapsed Contents button, not the whole header */
   #toc ~ header h1 {
+    font-size: 1.4em;
     padding-right: 3.5rem;
     margin-top: 0.3em;
   }
 
-  #toc {
-    max-width: 45vw;
-  }
+  #toc { max-width: 45vw; }
+  #toc details:not([open]) .toc-label { display: none; }
 
-  /* collapse the Contents button to just its icon (label returns when opened) */
-  #toc details:not([open]) summary .toc-label {
-    display: none;
-  }
-
-  /* keep the dino beside the info list instead of wrapping onto its own row */
   .header-flex {
     flex-wrap: nowrap;
     align-items: flex-start;
     gap: 0.75em;
   }
 
-  .header-flex img {
-    width: 64px;
-    height: auto;
-  }
-
-  .header-flex .myborder {
-    flex: 1;
-    min-width: 0;
-    padding: 0;
-  }
-
-  .header-flex .styled {
-    margin: 0;
-  }
-
-  .header-flex .styled li {
-    margin-bottom: 0.4em;
-    line-height: 1.4;
-  }
-
-  .header-flex .styled a {
-    white-space: nowrap;
-  }
-}
-
-@media (prefers-color-scheme: light) {
-  blockquote {
-    background: ghostwhite;
-    border-left: 3px dotted darkgreen;
-  }
-
-  pre, code {
-    background: ghostwhite;
-  }
-
-  a {
-    text-decoration: none;
-  }
-
-  a:hover {
-    background: ghostwhite;
-  }
-
-  #toc {
-    background-color: ghostwhite;
-  }
-
-  .myborder:hover {
-    border: 2px solid darkgreen;
-  }
+  .header-flex img { width: 64px; height: auto; }
+  .header-flex .myborder { padding: 0; }
+  .styled { margin: 0; }
+  .styled li { margin-bottom: 0.4em; line-height: 1.4; }
+  .styled a { white-space: nowrap; }
 }
 
 @media (prefers-color-scheme: dark) {
-  /* Solarized dark */
   body {
     color: #839496;
     background: #002b36;
+    --panel: #073642;
+    --quote: #859900;
   }
 
-  a {
-    color: #b58900;
-    text-decoration: none;
-  }
-
-  a:hover {
-    text-decoration: underline;
-  }
-
-  a:visited {
-    color: #cb4b16;
-  }
-
-  strong {
-    color: darkgray;
-  }
-
-  h1 {
-    color: #d33682;
-  }
-
-  h2,
-  h3,
-  h4,
-  h5,
-  h6 {
-    color: #859900;
-  }
-
-  pre, code {
-    background: #073642;
-    border: 1px solid #586e75;
-    box-shadow: 1px 1px 1px #586e75;
-    padding: 1px;
-  }
-
-  blockquote {
-    border-left: 3px dotted #859900;
-  }
-
-  #toc {
-    background-color: #073642;
-  }
-
-  .myborder:hover {
-    border: 2px solid darkgreen;
-  }
+  a { color: #b58900; }
+  a:visited { color: #cb4b16; }
+  strong { color: darkgray; }
+  h1 { color: #d33682; }
+  h2, h3, h4, h5, h6 { color: #859900; }
 }
