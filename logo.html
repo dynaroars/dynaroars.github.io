@@ -8,9 +8,10 @@
   <link rel="icon" href="files/roars-dino.svg">
   <link rel="stylesheet" href="files/org.css">
   <style>
-    main { max-width: 40rem; margin: auto; text-align: center; }
-    section { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+    main { max-width: 56rem; margin: auto; text-align: center; }
+    section { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
     figure { margin: 0; }
+    @media (max-width: 600px) { figure:first-child { display: none; } section { grid-template-columns: 1fr 1fr; } }
     img { display: block; max-width: 100%; height: auto; margin: 1rem auto; background: snow; }
   </style>
 </head>
@@ -24,10 +25,16 @@
         <img src="files/dino.png" width="280" alt="">
       </figure>
       <figure>
-        <figcaption>Proposed</figcaption>
+        <figcaption>Level</figcaption>
         <img src="files/roars-dino.svg" width="100" alt="Pixel dinosaur with three roar marks">
         <img src="files/roars-dino.svg" width="280" alt="">
         <a href="files/roars-dino.svg">SVG</a> · <a href="files/roars-dino.png">PNG</a>
+      </figure>
+      <figure>
+        <figcaption>Tilted up</figcaption>
+        <img src="files/roars-up.svg" width="100" alt="Pixel dinosaur roaring upward">
+        <img src="files/roars-up.svg" width="280" alt="">
+        <a href="files/roars-up.svg">SVG</a> · <a href="files/roars-up.png">PNG</a>
       </figure>
     </section>
   </main>
