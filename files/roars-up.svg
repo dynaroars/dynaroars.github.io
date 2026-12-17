@@ -1,5 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 28 28" shape-rendering="crispEdges">
   <title>ROARS Lab</title>
+  <style>@media (prefers-color-scheme: dark) { path { fill: #bcbcbc; } }</style>
   <path fill="#535353" fill-rule="evenodd" d="
     M14 3h4V2h4v1h1v3h-2v1h-3v2h2V8h3v1h-2v1h-4v2h2v2h-1v-1h-1v3h-1v2h-1v1h-1v5h1v1h-2v-3h-1v-1h-1v1h-1v1H9v1h1v1H8v-4H7v-1H6v-1H5v-1H4v-1H3v-1H2v-6h1v2h1v1h1v1h2v-1h1v-1h2v-1h1v-1h2V4h1Z
     M15 5h1v1h-1Z

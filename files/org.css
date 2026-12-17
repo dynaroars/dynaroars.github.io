@@ -9,6 +9,8 @@ body {
   --quote: darkgreen;
 }
 
+img[src$="roars-up.svg"] { color-scheme: light dark; }
+
 a { text-decoration: none; }
 a:hover { text-decoration: underline; }
 
