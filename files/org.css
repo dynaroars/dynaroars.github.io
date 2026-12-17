@@ -12,6 +12,17 @@ body {
 a { text-decoration: none; }
 a:hover { text-decoration: underline; }
 
+p > a[href^="https://github.com/dynaroars/"] + a[href="https://roars.dev"]::before {
+  content: "";
+  display: inline-block;
+  width: 1.3em;
+  height: 1.3em;
+  vertical-align: middle;
+  margin-right: 0.2em;
+  background: currentColor;
+  mask: url("roars-up.svg") center / contain no-repeat;
+}
+
 blockquote {
   margin: 1.5em 0;
   padding: 0.5em 10px;
